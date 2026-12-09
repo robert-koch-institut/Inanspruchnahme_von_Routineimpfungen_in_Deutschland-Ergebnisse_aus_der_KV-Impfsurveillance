@@ -23,7 +23,8 @@
           "Pertussis",
           "FSME",
           "Herpes zoster",
-          "COVID-19"
+          "COVID-19",
+          "Respiratorische Synzytial-Viren (RSV)"
         ]
       }
     },
@@ -38,6 +39,7 @@
         "enum": [
           "Schwangere",
           "Personen ab 60 Jahren",
+          "Personen ab 75 Jahren",
           "Personen mit Grunderkrankung",
           "Personen, die in FSME-Risikogebieten wohnen"
         ]
@@ -69,8 +71,11 @@
       "constraints": {
         "enum": [
           "Gesamt",
-          "1-4",
-          "5-9",
+          "Gesamt <18",
+          "Gesamt 18+",
+          "0,5-04",
+          "01-04",
+          "05-09",
           "10-14",
           "15-17",
           "18-29",
@@ -87,7 +92,8 @@
           "35-39",
           "60-64",
           "65-69",
-          "70-74"
+          "70-74",
+          "75-79"
         ]
       }
     },

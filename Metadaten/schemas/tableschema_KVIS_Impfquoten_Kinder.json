@@ -46,9 +46,7 @@
       ],
       "constraints": {
         "enum": [
-          "Standard",
-          "Indikation Grunderkrankungen",
-          "Indikation Schwangerschaft"
+          "Standard"
         ]
       }
     },
