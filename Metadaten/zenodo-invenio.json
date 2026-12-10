@@ -1,10 +1,10 @@
 {
   "title": "Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance",
-  "description": "<p>Im Datensatz &quot;Inanspruchnahme von Routineimpfungen in Deutschland – Ergebnisse aus der KV-Impfsurveillance&quot; des Robert Koch-Instituts werden die Impfquoten in der gesetzlich krankenversicherten Bevölkerung Deutschlands bereitgestellt. Nach dem Infektionsschutzgesetz (IfSG) übermitteln alle 17 kassenärztlichen Vereinigungen seit 2020 quartalsweise die pseudonymisierten vertragsärztlichen Abrechnungsdaten. Daraus werden Impfquoten auf kleinräumiger Ebene, in Altersgruppen sowie in Indikationsgruppen berechnet. Die Ergebnisse werden im Epidemiologischen Bulletin sowie über das interaktive Dashboard VacMap kommuniziert. Damit bildet der Datensatz eine Grundlage, um die Umsetzung der Impfempfehlungen systematisch zu erfassen und evidenzbasierte Maßnahmen zur Verbesserung der Impfprävention abzuleiten.</p>\n",
+  "description": "<p>Im Datensatz \"Inanspruchnahme von Routineimpfungen in Deutschland – Ergebnisse aus der KV-Impfsurveillance\" des Robert Koch-Instituts werden die Impfquoten in der gesetzlich krankenversicherten Bevölkerung Deutschlands bereitgestellt. Nach dem Infektionsschutzgesetz (IfSG) übermitteln alle 17 kassenärztlichen Vereinigungen seit 2020 quartalsweise die pseudonymisierten vertragsärztlichen Abrechnungsdaten. Daraus werden Impfquoten auf kleinräumiger Ebene, in Altersgruppen sowie in Indikationsgruppen berechnet. Die Ergebnisse werden im Epidemiologischen Bulletin sowie über das interaktive Dashboard VacMap kommuniziert. Damit bildet der Datensatz eine Grundlage, um die Umsetzung der Impfempfehlungen systematisch zu erfassen und evidenzbasierte Maßnahmen zur Verbesserung der Impfprävention abzuleiten.</p>",
   "resource_type": {
     "id": "dataset"
   },
-  "publication_date": "2026-01-09",
+  "publication_date": "2026-12-10",
   "creators": [
     {
       "person_or_org": {
@@ -98,10 +98,10 @@
   ],
   "contributors": [],
   "publisher": "Zenodo",
-  "version": "2026-01-09",
+  "version": "2026-12-10",
   "dates": [
     {
-      "date": "2026-01-09T13:23:18+01:00",
+      "date": "2026-12-10T09:15:42+01:00",
       "type": {
         "id": "created"
       },
@@ -288,43 +288,43 @@
       "subject": "Human Papillomavirus"
     },
     {
-      "subject": "D014645"
+      "subject": "Varicella zoster"
     },
     {
-      "subject": "D014645"
+      "subject": "Varizellen"
     },
     {
-      "subject": "D006562"
+      "subject": "Herpes zoster"
     },
     {
-      "subject": "D006562"
+      "subject": "Gürtelrose"
     },
     {
-      "subject": "D010567"
+      "subject": "Pertussis Impfung"
     },
     {
-      "subject": "D010567"
+      "subject": "Pertussis vaccine"
     },
     {
-      "subject": "D011247"
+      "subject": "Pregnancy"
     },
     {
-      "subject": "D011247"
+      "subject": "Schwangerschaft"
     },
     {
-      "subject": "D004675"
+      "subject": "Tick-Borne Encephalitis"
     },
     {
-      "subject": "D004675"
+      "subject": "Frühsommer-Meningoenzephalitis"
     },
     {
-      "subject": "D004675"
+      "subject": "FSME"
     },
     {
-      "subject": "D000086382"
+      "subject": "COVID-19"
     },
     {
-      "subject": "D000086402"
+      "subject": "SARS-CoV-2"
     },
     {
       "subject": "Human Respiratory Syncytial Virus"

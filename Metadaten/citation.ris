@@ -1,0 +1,83 @@
+TY  - DATA
+AB  - Im Datensatz "Inanspruchnahme von Routineimpfungen in Deutschland – Ergebnisse aus der KV-Impfsurveillance" des Robert Koch-Instituts werden die Impfquoten in der gesetzlich krankenversicherten Bevölkerung Deutschlands bereitgestellt. Nach dem Infektionsschutzgesetz (IfSG) übermitteln alle 17 kassenärztlichen Vereinigungen seit 2020 quartalsweise die pseudonymisierten vertragsärztlichen Abrechnungsdaten. Daraus werden Impfquoten auf kleinräumiger Ebene, in Altersgruppen sowie in Indikationsgruppen berechnet. Die Ergebnisse werden im Epidemiologischen Bulletin sowie über das interaktive Dashboard VacMap kommuniziert. Damit bildet der Datensatz eine Grundlage, um die Umsetzung der Impfempfehlungen systematisch zu erfassen und evidenzbasierte Maßnahmen zur Verbesserung der Impfprävention abzuleiten.
+AU  - Rieck, Thorsten
+AU  - Lottes, Matthäus
+AU  - Feig, Marcel
+AU  - Branke, Lisa
+AU  - Steffen, Annika
+DA  - 2026-12-10
+DO  - 10.5281/zenodo.24079688
+KW  - Impfung
+KW  - Vakzination
+KW  - Massenimpfung
+KW  - Impfschutz-Deckungsgrad
+KW  - Impfquoten
+KW  - Monitoring
+KW  - KV-Impfsurveillance
+KW  - Kleinkind
+KW  - Kind
+KW  - Diphtherie-Tetanus-Pertussis-Vakzine
+KW  - Diphtherie
+KW  - Tetanus
+KW  - Keuchhusten
+KW  - Poliomyelitis
+KW  - Poliovirusvakzine
+KW  - Haemophilus influenzae Typ b
+KW  - Hepatitis B
+KW  - Masern-Mumps-Röteln-Vakzine
+KW  - Masern
+KW  - Mumps
+KW  - Röteln
+KW  - Windpocken
+KW  - Windpockenvakzine
+KW  - Meningokokken, Serogruppe C
+KW  - Pneumokokkenvakzinen
+KW  - Rotavirus
+KW  - Rotavirusvakzine
+KW  - Vaccination
+KW  - Mass Vaccination
+KW  - Vaccination Coverage
+KW  - Infant
+KW  - Child
+KW  - Diphtheria-Tetanus-Pertussis Vaccine
+KW  - Diphtheria
+KW  - Whooping Cough
+KW  - Poliovirus Vaccines
+KW  - Haemophilus influenzae type b
+KW  - Measles
+KW  - Measles-Mumps-Rubella Vaccine
+KW  - Rubella
+KW  - Chickenpox
+KW  - Chickenpox Vaccine
+KW  - Neisseria meningitidis, Serogroup C
+KW  - Pneumococcal Vaccines
+KW  - Rotavirus Vaccines
+KW  - Open Data
+KW  - Offen Daten
+KW  - RKI
+KW  - Deutschland
+KW  - Germany
+KW  - Humanes Papillomavirus
+KW  - Human Papillomavirus
+KW  - Varicella zoster
+KW  - Varizellen
+KW  - Herpes zoster
+KW  - Gürtelrose
+KW  - Pertussis Impfung
+KW  - Pertussis vaccine
+KW  - Pregnancy
+KW  - Schwangerschaft
+KW  - Tick-Borne Encephalitis
+KW  - Frühsommer-Meningoenzephalitis
+KW  - FSME
+KW  - COVID-19
+KW  - SARS-CoV-2
+KW  - Human Respiratory Syncytial Virus
+KW  - RSV
+KW  - Humanes Respiratorisches Synzytial-Virus
+PY  - 2026
+TI  - Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance
+UR  - https://robert-koch-institut.github.io/Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance
+ET  - 2026-12-10
+N1  - License: CC-BY-4.0
+ER  -

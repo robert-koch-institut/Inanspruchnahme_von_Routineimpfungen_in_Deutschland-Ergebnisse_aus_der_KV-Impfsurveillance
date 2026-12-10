@@ -3,9 +3,6 @@
     "classification": {
       "type": "Dataset"
     },
-    "collection": [
-      "Robert Koch Institute"
-    ],
     "descriptions": [
       {
         "language": "DE (German)",
@@ -20,15 +17,15 @@
     ],
     "ids": [
       {
-        "identifier": "10.5281/zenodo.18197755",
+        "identifier": "10.5281/zenodo.24079688",
         "typeGeneral": "Dataset",
         "relationType": "A references B",
         "scheme": "DOI"
       },
       {
         "identifier": "https://github.com/robert-koch-institut/Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance",
-        "relationType": "A references B",
         "typeGeneral": "Dataset",
+        "relationType": "A references B",
         "scheme": "URL"
       }
     ],
@@ -223,10 +220,12 @@
         "label": "RKI"
       },
       {
-        "label": "Deutschland"
+        "label": "Deutschland",
+        "code": "http://id.nlm.nih.gov/mesh/D005858"
       },
       {
-        "label": "Germany"
+        "label": "Germany",
+        "code": "http://id.nlm.nih.gov/mesh/D005858"
       },
       {
         "label": "Humanes Papillomavirus",
@@ -237,56 +236,56 @@
         "code": "http://id.nlm.nih.gov/mesh/D027383"
       },
       {
-        "label": "D014645",
-        "code": "Varicella zoster"
+        "label": "Varicella zoster",
+        "code": "http://id.nlm.nih.gov/mesh/D014645"
       },
       {
-        "label": "D014645",
-        "code": "Varizellen"
+        "label": "Varizellen",
+        "code": "http://id.nlm.nih.gov/mesh/D014645"
       },
       {
-        "label": "D006562",
-        "code": "Herpes zoster"
+        "label": "Herpes zoster",
+        "code": "http://id.nlm.nih.gov/mesh/D006562"
       },
       {
-        "label": "D006562",
-        "code": "Gürtelrose"
+        "label": "Gürtelrose",
+        "code": "http://id.nlm.nih.gov/mesh/D006562"
       },
       {
-        "label": "D010567",
-        "code": "Pertussis Impfung"
+        "label": "Pertussis Impfung",
+        "code": "http://id.nlm.nih.gov/mesh/D010567"
       },
       {
-        "label": "D010567",
-        "code": "Pertussis vaccine"
+        "label": "Pertussis vaccine",
+        "code": "http://id.nlm.nih.gov/mesh/D010567"
       },
       {
-        "label": "D011247",
-        "code": "Pregnancy"
+        "label": "Pregnancy",
+        "code": "http://id.nlm.nih.gov/mesh/D011247"
       },
       {
-        "label": "D011247",
-        "code": "Schwangerschaft"
+        "label": "Schwangerschaft",
+        "code": "http://id.nlm.nih.gov/mesh/D011247"
       },
       {
-        "label": "D004675",
-        "code": "Tick-Borne Encephalitis"
+        "label": "Tick-Borne Encephalitis",
+        "code": "http://id.nlm.nih.gov/mesh/D004675"
       },
       {
-        "label": "D004675",
-        "code": "Frühsommer-Meningoenzephalitis"
+        "label": "Frühsommer-Meningoenzephalitis",
+        "code": "http://id.nlm.nih.gov/mesh/D004675"
       },
       {
-        "label": "D004675",
-        "code": "FSME"
+        "label": "FSME",
+        "code": "http://id.nlm.nih.gov/mesh/D004675"
       },
       {
-        "label": "D000086382",
-        "code": "COVID-19"
+        "label": "COVID-19",
+        "code": "http://id.nlm.nih.gov/mesh/D000086382"
       },
       {
-        "label": "D000086402",
-        "code": "SARS-CoV-2"
+        "label": "SARS-CoV-2",
+        "code": "http://id.nlm.nih.gov/mesh/D000086402"
       },
       {
         "label": "Human Respiratory Syncytial Virus",
@@ -314,11 +313,12 @@
         },
         "label": "CC BY 4.0 (Creative Commons Attribution 4.0 International)"
       },
-      "version": "2026-01-09"
+      "version": "2026-12-10"
     },
     "webpage": "https://robert-koch-institut.github.io/Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance",
     "contributors": [
       {
+        "nameType": "Personal",
         "affiliations": [
           {
             "name": "Robert Koch-Institut",
@@ -330,7 +330,6 @@
             ]
           }
         ],
-        "nameType": "Personal",
         "personal": {
           "type": "Creator/Author",
           "givenName": "Thorsten",
@@ -344,6 +343,7 @@
         }
       },
       {
+        "nameType": "Personal",
         "affiliations": [
           {
             "name": "Robert Koch-Institut",
@@ -355,7 +355,6 @@
             ]
           }
         ],
-        "nameType": "Personal",
         "personal": {
           "type": "Creator/Author",
           "givenName": "Matthäus",
@@ -369,6 +368,7 @@
         }
       },
       {
+        "nameType": "Personal",
         "affiliations": [
           {
             "name": "Robert Koch-Institut",
@@ -380,7 +380,6 @@
             ]
           }
         ],
-        "nameType": "Personal",
         "personal": {
           "type": "Creator/Author",
           "givenName": "Marcel",
@@ -388,6 +387,7 @@
         }
       },
       {
+        "nameType": "Personal",
         "affiliations": [
           {
             "name": "Robert Koch-Institut",
@@ -399,7 +399,6 @@
             ]
           }
         ],
-        "nameType": "Personal",
         "personal": {
           "type": "Creator/Author",
           "givenName": "Lisa",
@@ -413,6 +412,7 @@
         }
       },
       {
+        "nameType": "Personal",
         "affiliations": [
           {
             "name": "Robert Koch-Institut",
@@ -424,7 +424,6 @@
             ]
           }
         ],
-        "nameType": "Personal",
         "personal": {
           "type": "Creator/Author",
           "givenName": "Annika",
