@@ -4,12 +4,18 @@
       "name": "Berichtszeitpunkt",
       "type": "string",
       "description": "Je nach Impfung und Zielgruppe ist der Berichtszeitpunkt entweder die Saison (z.B. `2023/24`), das Jahr des Schwangerschaftsbeginns (z.B. `2022`) oder das letzte Quartal des Beobachtungszeitraums (z.B.`I/2024`).",
+      "missingValues": [
+        ""
+      ],
       "example": "2023/24, 2022, I/2024"
     },
     {
       "name": "Impfung",
       "type": "string",
       "description": "Zielkrankheiten der eingesetzten Impfstoffe",
+      "missingValues": [
+        ""
+      ],
       "constraints": {
         "enum": [
           "Influenza",
@@ -17,7 +23,8 @@
           "Pertussis",
           "FSME",
           "Herpes zoster",
-          "COVID-19"
+          "COVID-19",
+          "Respiratorische Synzytial-Viren (RSV)"
         ]
       }
     },
@@ -25,10 +32,14 @@
       "name": "Zielgruppe",
       "type": "string",
       "description": "Art der Impfempfehlung",
+      "missingValues": [
+        ""
+      ],
       "constraints": {
         "enum": [
           "Schwangere",
           "Personen ab 60 Jahren",
+          "Personen ab 75 Jahren",
           "Personen mit Grunderkrankung",
           "Personen, die in FSME-Risikogebieten wohnen"
         ]
@@ -38,6 +49,9 @@
       "name": "Impfstatus",
       "type": "string",
       "description": "Ausprägung des Impfstatus",
+      "missingValues": [
+        ""
+      ],
       "constraints": {
         "enum": [
           "1 Dosis",
@@ -51,11 +65,17 @@
       "name": "Altersgruppe",
       "type": "string",
       "description": "Alter zum Berichtszeitpunkt in verschiedenen Gruppen (Gesamtwert über alle Altersgruppen; 5-Jahresaltersgruppen bei Schwangeren und der Pneumokokken-Standardimpfung, 10-Jahresaltersgruppen bei anderen Erwachsenenimpfungen)",
+      "missingValues": [
+        ""
+      ],
       "constraints": {
         "enum": [
           "Gesamt",
-          "1-4",
-          "5-9",
+          "Gesamt <18",
+          "Gesamt 18+",
+          "0,5-04",
+          "01-04",
+          "05-09",
           "10-14",
           "15-17",
           "18-29",
@@ -72,7 +92,8 @@
           "35-39",
           "60-64",
           "65-69",
-          "70-74"
+          "70-74",
+          "75-79"
         ]
       }
     },
@@ -80,6 +101,9 @@
       "name": "Bundesland_Name",
       "type": "string",
       "description": "Name des Bundeslandes des zugeordneten Landkreises",
+      "missingValues": [
+        ""
+      ],
       "constraints": {
         "enum": [
           "Baden-Württemberg",
@@ -105,6 +129,9 @@
       "name": "Bundesland_short",
       "type": "string",
       "description": "Codes des Bundeslandes des zugeordneten Landkreises",
+      "missingValues": [
+        ""
+      ],
       "constraints": {
         "enum": [
           "BB",
@@ -130,6 +157,9 @@
       "name": "KV_Region_Name",
       "type": "string",
       "description": "Name der KV-Region des zugeordneten Landkreises",
+      "missingValues": [
+        ""
+      ],
       "constraints": {
         "enum": [
           "Baden-Württemberg",
@@ -157,6 +187,9 @@
       "name": "KV_Region_short",
       "type": "string",
       "description": "Kürzel der KV-Region des zugeordneten Landkreises",
+      "missingValues": [
+        ""
+      ],
       "constraints": {
         "enum": [
           "BB",
@@ -185,6 +218,7 @@
       "type": "string",
       "description": "Name des Landkreises",
       "missingValues": [
+        "",
         "NA"
       ],
       "constraints": {
@@ -599,6 +633,7 @@
       "type": "integer",
       "description": "ID des Landkreises nach dem amtlichen Gemeindeschlüssel (AGS)",
       "missingValues": [
+        "",
         "NA"
       ],
       "constraints": {
@@ -1010,8 +1045,9 @@
     {
       "name": "Bevoelkerung_Gewicht",
       "type": "number",
-      "description": "Größe der Bevölkerung im jeweiligen Stratum (siehe [Berechnung der Impfquoten](#Berechnung-der-Impfquoten))",
+      "description": "Größe der Bevölkerung im jeweiligen Stratum (siehe [Berechnung der Impfquoten](https://github.com/robert-koch-institut/Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance#berechnung-der-impfquoten))",
       "missingValues": [
+        "",
         "NA"
       ],
       "constraints": {
@@ -1021,8 +1057,9 @@
     {
       "name": "Impfquote",
       "type": "number",
-      "description": "Anteil der geimpften Personen (siehe [Berechnung der Impfquoten](#Berechnung-der-Impfquoten))",
+      "description": "Anteil der geimpften Personen (siehe [Berechnung der Impfquoten](https://github.com/robert-koch-institut/Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance#berechnung-der-impfquoten))",
       "missingValues": [
+        "",
         "NA"
       ],
       "constraints": {
